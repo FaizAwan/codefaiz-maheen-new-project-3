@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>एडमिन पैनल - ई‑बुक स्टोर</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>एडमिन पैनल</h1>
+        <nav>
+            <a href="index.html">स्टोर पर जाएँ</a>
+            <a href="admin.html">एडमिन पैनल</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="book-form-section">
+            <h2>नया ई‑बुक जोड़ें / संपादित करें</h2>
+            <form id="book-form">
+                <input type="hidden" id="book-id">
+                <label>शीर्षक:<br><input type="text" id="title" required></label><br>
+                <label>लेखक:<br><input type="text" id="author" required></label><br>
+                <label>कीमत (₹):<br><input type="number" id="price" min="0" required></label><br>
+                <label>कवरेज इमेज URL:<br><input type="url" id="image" required></label><br>
+                <button type="submit">सहेजें</button>
+                <button type="button" id="reset-form">रीसेट</button>
+            </form>
+        </section>
+
+        <section id="book-table-section">
+            <h2>सभी ई‑बुक</h2>
+            <table id="book-table">
+                <thead>
+                    <tr><th>शीर्षक</th><th>लेखक</th><th>कीमत</th><th>क्रिया</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

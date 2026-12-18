@@ -1,0 +1,41 @@
+/* बेस रीसैट */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#f9f9f9;color:#333;line-height:1.6;}
+header{background:#2c3e50;color:#fff;padding:1rem;display:flex;justify-content:space-between;align-items:center;}
+header h1{margin:0;font-size:1.5rem;}
+nav a{color:#fff;margin-right:1rem;text-decoration:none;}
+nav a:hover{text-decoration:underline;}
+#cart-icon{cursor:pointer;background:#e74c3c;color:#fff;padding:0.3rem 0.6rem;border-radius:4px;}
+main{padding:1rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;}
+.book-card{background:#fff;padding:1rem;border-radius:6px;box-shadow:0 2px 5px rgba(0,0,0,0.1);display:flex;flex-direction:column;justify-content:space-between;}
+.book-card img{max-width:100%;height:auto;border-radius:4px;}
+.book-card h3{margin:0.5rem 0;font-size:1.1rem;}
+.book-card p{margin:0.3rem 0;}
+.book-card button{margin-top:auto;background:#27ae60;color:#fff;border:none;padding:0.5rem;border-radius:4px;cursor:pointer;}
+.book-card button:hover{background:#219150;}
+
+/* मॉडल */
+.modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);display:flex;justify-content:center;align-items:center;}
+.modal-content{background:#fff;padding:1.5rem;border-radius:6px;max-width:400px;width:90%;}
+.hidden{display:none;}
+
+/* एडमिन पैनल */
+#book-form-section, #book-table-section{margin-bottom:2rem;}
+#book-form label{display:block;margin-bottom:0.5rem;}
+#book-form input{width:100%;padding:0.4rem;margin-top:0.2rem;border:1px solid #ccc;border-radius:4px;}
+#book-form button{margin-top:0.8rem;padding:0.5rem 1rem;background:#2980b9;color:#fff;border:none;border-radius:4px;cursor:pointer;}
+#book-form button:hover{background:#2472a4;}
+#reset-form{background:#7f8c8d;margin-left:0.5rem;}
+#reset-form:hover{background:#707b7c;}
+#book-table{width:100%;border-collapse:collapse;}
+#book-table th,#book-table td{border:1px solid #ddd;padding:0.6rem;text-align:left;}
+#book-table th{background:#ecf0f1;}
+.action-btn{background:#e67e22;color:#fff;border:none;padding:0.3rem 0.6rem;border-radius:4px;cursor:pointer;margin-right:0.3rem;}
+.action-btn.delete{background:#c0392b;}
+.action-btn:hover{opacity:0.9;}
+
+@media (max-width:600px){
+    header{flex-direction:column;align-items:flex-start;}
+    nav{margin-top:0.5rem;}
+}
